@@ -1,0 +1,10 @@
+{
+  "jwt_token": "请在此处粘贴新的 JWT Token",
+  "code": "YOUR_PLATFORM_CODE",
+  "user_version": "1.2.9",
+  "username": "YOUR_ACCOUNT",
+  "password": "YOUR_PASSWORD_MD5",
+  "last_refresh": null,
+  "app_key": "",
+  "app_secret": ""
+}
